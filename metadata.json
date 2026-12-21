@@ -1,0 +1,6 @@
+{
+  "name": "DevFlow 3D",
+  "description": "A futuristic personal productivity platform for developers and students with real-time task tracking, 3D focus studio, smart scheduling, analytics, and an AI productivity assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
